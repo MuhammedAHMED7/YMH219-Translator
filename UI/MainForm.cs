@@ -313,7 +313,7 @@ public sealed class MainForm : Form
         actions.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
         actions.Controls.Add(new Label
         {
-            Text = "Tek paragraf gönderin. MyMemory'e aktarılan metne özel bilgi yazmayın.",
+            Text = "MyMemory gönderilen metinleri uzun süre saklayabilir. Kişisel bilgi göndermeyin.",
             Dock = DockStyle.Fill,
             TextAlign = ContentAlignment.MiddleLeft,
             ForeColor = Muted,

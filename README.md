@@ -61,7 +61,7 @@ Derleme sonrasında uygulama `bin\Release\net10.0-windows\YMH219.Translator.exe`
 2. Çevrilecek metni yazıp **Çevir** düğmesine basın. `Ctrl+Enter` kısayolu da kullanılabilir.
 3. Sonucu okuyun veya **Sonucu kopyala** düğmesini kullanın.
 
-Çeviri isteği, girdiğiniz metni seçtiğiniz dillerle birlikte MyMemory sunucusuna gönderir. Özel veya kişisel bilgi içeren metinleri göndermeyin. Uygulama çevrimdışı çeviri yapmaz. API isteği tek paragraf ve en fazla 500 UTF-8 bayt kabul edecek şekilde sınırlandırılmıştır. MyMemory'nin anonim kullanım limiti günlük 5.000 karakterdir; limit ve servis kullanılabilirliği değişebilir. Çeviri kalitesi hizmetin sağladığı eşleşmelere bağlıdır.
+Çeviri isteği, girdiğiniz metni seçtiğiniz dillerle birlikte MyMemory sunucusuna gönderir. MyMemory koşulları gönderilen metinlerin uzun süre saklanabildiğini, IP adresi ve ziyaret zamanı gibi erişim kayıtlarının toplanabileceğini belirtir. Özel veya kişisel bilgi içeren metinleri göndermeyin. Uygulama çevrimdışı çeviri yapmaz. API isteği tek paragraf ve en fazla 500 UTF-8 bayt kabul edecek şekilde sınırlandırılmıştır. MyMemory'nin anonim kullanım limiti günlük 5.000 karakterdir; limit ve servis kullanılabilirliği değişebilir. Çeviri kalitesi hizmetin sağladığı eşleşmelere bağlıdır.
 
 MyMemory'nin [API belgesi](https://mymemory.translated.net/doc/spec.php) ve [kullanım sınırları](https://mymemory.translated.net/doc/usagelimits.php) geçerlidir. Bu depo ders amaçlı bir örnektir. MyMemory'nin [kullanım koşulları](https://mymemory.translated.net/terms-and-conditions) hizmetin ayrıca izin alınmadan olduğu gibi yeniden satılamayacağını belirtir. Ücretli/ticari bir ürün için uygun lisansa sahip çeviri sağlayıcısı kullanın ve gerekli izinleri alın.
 
