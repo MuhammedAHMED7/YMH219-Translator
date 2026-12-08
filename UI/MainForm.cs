@@ -101,9 +101,9 @@ public sealed class MainForm : Form
     {
         ConfigureButton(_translateButton, "Çevir", Teal, Color.White, 150);
         ConfigureButton(_cancelButton, "İsteği durdur", Color.FromArgb(248, 250, 251), Ink, 124);
-        ConfigureButton(_copyButton, "Sonucu kopyala", Color.FromArgb(238, 247, 246), Teal, 132);
+        ConfigureButton(_copyButton, "Sonucu kopyala", Color.FromArgb(238, 247, 246), Teal, 162);
         ConfigureButton(_clearButton, "Temizle", Color.FromArgb(248, 250, 251), Ink, 90);
-        ConfigureButton(_clearHistoryButton, "Geçmişi sil", Color.FromArgb(248, 250, 251), Ink, 96);
+        ConfigureButton(_clearHistoryButton, "Geçmişi sil", Color.FromArgb(248, 250, 251), Ink, 116);
         ConfigureButton(_swapButton, "⇄", Color.White, Teal, 48);
         _translateButton.Enabled = false;
         _cancelButton.Enabled = false;
@@ -138,7 +138,7 @@ public sealed class MainForm : Form
         {
             Text = "YMH219  /  ÇOK DİLLİ SÖZLÜK VE ÇEVİRİ",
             AutoSize = true,
-            Font = new Font("Segoe UI", 9F),
+            Font = new Font("Segoe UI", 10F),
             ForeColor = Color.FromArgb(183, 204, 214),
             Location = new Point(96, 55)
         });
@@ -347,7 +347,7 @@ public sealed class MainForm : Form
         layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 46));
         var heading = new Panel { Dock = DockStyle.Fill, BackColor = Color.White };
         heading.Controls.Add(new Label { Text = "SON ÇEVİRİLER", AutoSize = true, Font = new Font("Segoe UI", 10F, FontStyle.Bold), ForeColor = Ink, Location = new Point(0, 2) });
-        heading.Controls.Add(new Label { Text = "Bu oturumda yapılan işlemler", AutoSize = true, Font = new Font("Segoe UI", 8.5F), ForeColor = Muted, Location = new Point(0, 28) });
+        heading.Controls.Add(new Label { Text = "Bu oturumdaki çeviriler", AutoSize = true, Font = new Font("Segoe UI", 8.5F), ForeColor = Muted, Location = new Point(0, 28) });
         _clearHistoryButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
         _clearHistoryButton.Location = new Point(heading.Width - _clearHistoryButton.Width, 5);
         heading.Resize += (_, _) => _clearHistoryButton.Left = heading.ClientSize.Width - _clearHistoryButton.Width;
