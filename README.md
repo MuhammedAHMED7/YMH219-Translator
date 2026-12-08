@@ -2,7 +2,8 @@
 
 YMH219 Nesne Tabanlı Programlama dersi Ek Ödev 8 için hazırlanmış Windows masaüstü çeviri uygulaması. Metni seçilen kaynak dilden hedef dile MyMemory API üzerinden çevirir; yanıt gelene kadar arayüz yanıt vermeye devam eder.
 
-**Öğrenci:** Muhammed AHMED  
+**Öğrenci:** Muhammed AHMED
+
 **Öğrenci numarası:** 250541604
 
 ## Ekran görüntüleri
