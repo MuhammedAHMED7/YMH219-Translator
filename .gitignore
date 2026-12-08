@@ -7,4 +7,6 @@
 *.log
 *.tmp
 appsettings.local.json
+publish/
+artifacts/
 
